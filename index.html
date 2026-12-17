@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NovaSkill — Обзор продаж</title><link rel="stylesheet" href="styles.css"><script defer src="app.js"></script>
+<header><div class="wrap row"><strong><svg width="34" height="34" viewBox="0 0 34 34"><rect width="34" height="34" rx="10" fill="#215ee8"/><path d="M8 25V9l18 16V9" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round"/></svg>NovaSkill</strong><span>Июнь — август 2026</span></div></header>
+<main class="wrap">
+<div class="row"><h1>Обзор продаж</h1><nav id="period" aria-label="Месяц"><button>Июнь</button><button>Июль</button><button>Август</button></nav></div>
+<section class="overview"><div class="hero row"><div><small>Решение для руководителя</small><h2>Собственный отдел — поэтапно</h2>Начните с вечерней смены и горячих заявок. Сохраните подрядчика на время перехода.</div><button id="openPlan">Показать рекомендацию　→</button></div>
+<div class="metrics" aria-live="polite">
+<div>Тёплые контакты в день<b id="warm"></b><span id="dw"></span></div>
+<div>Горячие заявки в день<b id="hot"></b><span id="dh"></span></div>
+<div>Первое касание<b class="bad">8 ч 40 мин</b>Медиана за период</div>
+<div>Собственный отдел<b>12–13 <em>чел.</em></b>Оценка с резервом при 5/2</div>
+</div></section>
+<div class="grid">
+<section><h2>Динамика обращений</h2><p>Среднее за день · 2026</p>
+<div class="legend"><i></i>Тёплые контакты <i></i>Горячие заявки</div>
+<div id="chart"></div>
+<footer>В дни живого запуска в среднем 420 новых контактов, максимум — 690. До 86 горячих заявок. Пик обычно длится 2 дня.</footer></section>
+<section><h2>Скорость ответа</h2><p>За весь период</p>
+<div class="evening"><b>64%</b>контактов поступают<br>с 18:30 до 22:30</div>
+Ответ за 15 минут <strong>6%</strong><meter min="0" max="100" value="6"></meter>
+Ответ за 3 рабочих часа <strong>34%</strong><meter min="0" max="100" value="34"></meter>
+<footer><span class="bad">65% сообщений</span> сначала обрабатывает только автоматика. Человек отвечает позже или не подключается.</footer></section>
+<section><h2>Воронка продаж</h2><p>Из 100 обращений за весь период</p>
+<nav id="type" aria-label="Тип обращения"><button>Тёплые контакты</button><button>Горячие заявки</button></nav>
+<div id="steps" aria-live="polite"></div><footer>Полностью оплачивают за 14 дней 43% горячих заявок и 7% тёплых контактов. Разница — 36 п. п.</footer></section>
+<section><h2>Расчёт смены</h2><p>48 ч работы в день · 7 полезных часов на человека</p>
+<label for="count">Менеджеров в смене</label><strong id="n"></strong>
+<input type="range" min="1" max="15" value="7" id="count"><div class="row"><span>1</span><span>15</span></div>
+<div id="result" aria-live="polite"></div>
+<footer>Дефицит — менее 48 ч. Баланс — от 48 до менее 55 ч. Резерв — минимум 7 ч сверх потребности, то есть целая смена одного менеджера.</footer></section>
+<section><h2>Команда подрядчика</h2><p>12 в штате · в среднем 9,2 в смене · 7 дней в неделю</p>На одного менеджера в день
+<div class="line">Попытки звонка<strong>96</strong></div><div class="line">Сообщения<strong>118</strong></div><div class="line">Телефон, включая гудки<strong>128 мин</strong></div><div class="line">Зафиксированная активность<strong>6,2 ч</strong></div></section>
+<section><h2>Штат для работы без выходных</h2><p>48 ÷ 7 ≈ 6,86 → минимум 7 человек ежедневно</p>
+<div class="line">6 смен в неделю<strong>9 чел.</strong></div><div class="line">График 5/2<strong>10 чел.</strong></div><div class="line good">5/2 с резервом<strong>12–13 чел.</strong></div>
+<footer>Резерв 20–30% на подмены — допущение кандидата. Пиковые дни в расчёт не входят.</footer></section>
+</div>
+<dialog aria-labelledby="title"><h2 id="title">План перехода</h2><p>С июня по август тёплый поток вырос на 91,3%, горячий — на 100%. При медиане ожидания 8 ч 40 мин стоит проверить расписание и порядок обработки заявок до расширения штата.</p>
+<ol><li>Запустите собственную смену с покрытием 18:30–22:30. На эти часы приходится 64% контактов. Подрядчику оставьте остальной поток и подстраховку.</li>
+<li>Первыми передавайте менеджерам горячие заявки. Доля полной оплаты за 14 дней у них 43% против 7%. В дни запусков временно усиливайте смену.</li>
+<li>Еженедельно сравнивайте команды по одинаковым типам заявок и часам поступления. Отслеживайте медиану первого ответа человека, долю ответов за 15 минут и оплаты через 14 дней.</li>
+<li>Расширяйте собственный отдел, если ответы ускорились без снижения конверсии. До отказа от подрядчика сравните расходы и выручку.</li></ol>
+<p>Данных о цене аутсорсинга, зарплатах и выручке недостаточно для вывода об экономии или росте прибыли.</p><form method="dialog"><button>Закрыть</button></form></dialog>
+</main></html>
+
